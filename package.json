@@ -67,7 +67,8 @@
     "vitest-fetch-mock": "0.4.5"
   },
   "overrides": {
-    "eslint": "10.15.0"
+    "eslint": "10.15.0",
+    "joi": "18.3.2"
   },
   "publishConfig": {
     "access": "public"
