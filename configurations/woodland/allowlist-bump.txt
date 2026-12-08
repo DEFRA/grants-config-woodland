@@ -2,3 +2,4 @@ Date       | Ticket   | Tranche | Description                                   
 ---------- | -------- | ------- | ------------------------------------------------------------------- | ------------------------------------
 23/11/2026 | TGC-1917 | 26      | Woodland Management Plan - Add 20 users to Woodland Management Plan |
 24/11/2026 | TGC-1917 | 26      | Woodland Management Plan - Add 20 users to Woodland Management Plan | (Env var not updated during release)
+08/12/2026 | TGC-1947 | 27      | Woodland Management Plan - Add 28 users to Woodland Management Plan |
