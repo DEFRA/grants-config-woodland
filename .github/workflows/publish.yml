@@ -33,7 +33,7 @@ permissions:
 
 jobs:
   publish:
-    uses: DEFRA/grants-config-bootstrap/.github/workflows/publish-config.yml@7a540925b7b5fc08f4db10cc73825046a80531cc
+    uses: DEFRA/grants-config-bootstrap/.github/workflows/publish-config.yml@df97e96ea6c1f8a31836884a16faf5064cdf1b64
     with:
       aws_account_id: '094954420758'
       commit_message: ${{ inputs.commit_message }}
