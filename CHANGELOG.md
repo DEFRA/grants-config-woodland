@@ -1,5 +1,11 @@
 # grants-config-woodland
 
+## 1.51.2
+
+### Patch Changes
+
+- b14206b: TGC-1964: Woodland Management Plan - Add 25 users to Woodland Management Plan (tranche 28). Bump the allowlist file.
+
 ## 1.51.1
 
 ### Patch Changes
