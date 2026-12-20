@@ -467,12 +467,6 @@
               "component": "paragraph",
               "items": [
                 {
-                  "text": "jsonata:$join([$.agreement.applicant.customer.name.title, $.agreement.applicant.customer.name.first, $.agreement.applicant.customer.name.middle, $.agreement.applicant.customer.name.last][$ != null and $ != ''], ' ')"
-                },
-                {
-                  "text": ", of "
-                },
-                {
                   "text": "$.agreement.applicant.business.name"
                 },
                 {
